@@ -6,7 +6,7 @@ Before work, apply these instruction files in order:
 
 1. `../../../AGENTS.md` for the root Agent Manager.
 2. `../../AGENTS.md` for the Personal Area Manager.
-3. `../AGENTS.md` for the Personal Development Orchestrator.
+3. `../GUIDE.md` for Personal development.
 4. This file for the Kobo sync repository.
 
 Read a missing parent explicitly. Stop if a required file is missing, inaccessible, or in conflict.
